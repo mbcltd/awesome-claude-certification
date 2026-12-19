@@ -31,6 +31,7 @@ Anthropic's certification program covers four credentials delivered through Pear
 - [claude-architect](https://github.com/timothywarner-org/claude-architect) — Tim Warner's study materials, code examples, and practice scenarios covering all five Architect Foundations domains.
 - [claude-architect-exam-guide](https://github.com/sarveshtalele/claude-architect-exam-guide) — Prep guide for the Architect Foundations and Professional exams, with curated resources and a learning path aimed at both non-technical learners and engineers.
 - [claude-architect-exam-prep](https://github.com/avidevelops/claude-architect-exam-prep) — Community guide built from a detailed Q&A thread of Architect exam-style questions, breaking down multi-agent architectures, context management, tool design, and batch processing.
+- [claudecerts.ai](https://claudecerts.ai/) — Free study guides for all five exams with domain weights, prep paths and 10 original sample questions with sources; an optional paid iOS app has 300. Independent, not affiliated with Anthropic (maintained by the submitter).
 - [Ravikiran Srinivasulu — CCAO-F Study Guide](https://ravikirans.com/claude-certified-associate-foundations-study-guide/) — Free study guide for the Associate exam, organised by exam domain.
 - [Tutorials Dojo — CCAO-F Study Guide](https://tutorialsdojo.com/ccao-f-claude-certified-associate-foundations-study-guide/) — Free study guide for the Associate exam from the AWS-certification prep publisher, with paid practice exams also available.
 
