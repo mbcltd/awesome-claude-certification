@@ -26,6 +26,7 @@ Anthropic's certification program covers four credentials delivered through Pear
 
 ## Free Practice & Study Tools
 
+- [AI Cert Exams — Claude Certification Prep](https://aicertexams.com/claude-certified-developer) — Free domain-mapped study guides and practice questions for CCDV-F, plus a 20-question no-signup diagnostic covering Claude certifications.
 - [CCA Prep](https://passcca.com) — Free practice MCQs for the Associate (CCAO-F) exam organised by the seven exam domains, with per-domain progress tracking and explained answers. One domain free; subscription unlocks the rest. Independent, not affiliated with Anthropic. (Maintained by the publisher of this list.)
 - [cca-prep](https://github.com/zasmail/cca-prep) — Build-by-doing prep for the Architect Foundations exam: six hands-on modules, one per exam scenario, themed around a fintech case study.
 - [claude-architect](https://github.com/timothywarner-org/claude-architect) — Tim Warner's study materials, code examples, and practice scenarios covering all five Architect Foundations domains.
