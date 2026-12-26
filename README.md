@@ -52,6 +52,7 @@ Anthropic's certification program covers four credentials delivered through Pear
 ## Communities
 
 - [cca-f topic on GitHub](https://github.com/topics/cca-f) — Repositories tagged for the Architect Foundations exam: study guides, practice questions, and prep tooling.
+- [Certified AI Consultant Program](https://szymonpaluch.com/certified-ai-consultant-program) — Paid subscription for consultants who have shipped LLM projects, with admission by application, Claude certification study materials, live sessions and a private Discord.
 - [r/Anthropic on Reddit](https://www.reddit.com/r/Anthropic/) — Subreddit for Anthropic news and discussion, including certification announcements. Not an official Anthropic channel.
 - [r/ClaudeAI on Reddit](https://www.reddit.com/r/ClaudeAI/) — The largest Claude community. Exam experiences, study advice, and discussion of the certification track. Not an official Anthropic channel.
 
