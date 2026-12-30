@@ -2,7 +2,7 @@
 
 > A curated list of resources for Anthropic's Claude certification exams — official registration and learning material, free study guides and practice tools, courses, and communities.
 
-Anthropic's certification program covers four credentials delivered through Pearson VUE: Claude Certified Associate – Foundations (CCAO-F, $99) for professionals who use Claude at work, Claude Certified Developer – Foundations (CCDV-F, $125) for engineers building on the API, and Claude Certified Architect – Foundations (CCAR-F, $125) and Professional (CCAR-P, $175) for solution architects. This list collects resources for preparing for any of them; some community resources use the older "CCA-F" shorthand for the Architect Foundations exam. This list is community-maintained and is not affiliated with, authorised by, or endorsed by Anthropic. Claude and Anthropic are trademarks of Anthropic PBC.
+Anthropic's certification program covers five credentials delivered through Pearson VUE: Claude Certified Associate – Foundations (CCAO-F, $99) for professionals who use Claude at work, Claude Certified Developer – Foundations (CCDV-F, $125) and Professional (CCDV-P, $175) for engineers building on the API, and Claude Certified Architect – Foundations (CCAR-F, $125) and Professional (CCAR-P, $175) for solution architects. This list collects resources for preparing for any of them; some community resources use the older "CCA-F" shorthand for the Architect Foundations exam. This list is community-maintained and is not affiliated with, authorised by, or endorsed by Anthropic. Claude and Anthropic are trademarks of Anthropic PBC.
 
 ## Contents
 
@@ -20,12 +20,14 @@ Anthropic's certification program covers four credentials delivered through Pear
 - [Anthropic Partner Academy](https://anthropic-partners.skilljar.com/) — The platform that hosts the certification exams, prep courses, FAQ, and policies. Partner-network validation is required at login.
 - [Claude Certified Architect – Foundations registration](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) — Registration page for the CCAR-F exam.
 - [Claude Certified Architect – Professional registration](https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification) — Registration page for the CCAR-P exam.
-- [Claude Certified Associate – Foundations registration](https://anthropic-partners.skilljar.com/claude-certified-associate-foundations-certification) — Registration page for the CCAO-F exam: 60 questions, 120 minutes, scored out of 1000 with a 720 pass mark.
+- [Claude Certified Associate – Foundations registration](https://anthropic-partners.skilljar.com/claude-certified-associate-foundations-certification) — Registration page for the CCAO-F exam: 70 questions, 120 minutes, scored out of 1000 with a 720 pass mark.
 - [Claude Certified Developer – Foundations registration](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) — Registration page for the CCDV-F exam.
-- [Pearson VUE — Claude Certification Program](https://www.pearsonvue.com/us/en/anthropic.html) — Exam delivery partner. Scheduling, test-centre and online-proctoring options for all four exams.
+- [Claude Certified Developer – Professional registration](https://anthropic-partners.skilljar.com/claude-certified-developer-professional-certification) — Registration page for the CCDV-P exam.
+- [Pearson VUE — Claude Certification Program](https://www.pearsonvue.com/us/en/anthropic.html) — Exam delivery partner. Scheduling, test-centre and online-proctoring options for all five exams.
 
 ## Free Practice & Study Tools
 
+- [AI Exam Guide](https://aiexamguide.com/) — Free study guides and 10-question practice tests for all five exams, with every answer explained and no sign-up. Independent, not affiliated with Anthropic.
 - [CCA Prep](https://passcca.com) — Free practice MCQs for the Associate (CCAO-F) exam organised by the seven exam domains, with per-domain progress tracking and explained answers. One domain free; subscription unlocks the rest. Independent, not affiliated with Anthropic. (Maintained by the publisher of this list.)
 - [cca-prep](https://github.com/zasmail/cca-prep) — Build-by-doing prep for the Architect Foundations exam: six hands-on modules, one per exam scenario, themed around a fintech case study.
 - [claude-architect](https://github.com/timothywarner-org/claude-architect) — Tim Warner's study materials, code examples, and practice scenarios covering all five Architect Foundations domains.
